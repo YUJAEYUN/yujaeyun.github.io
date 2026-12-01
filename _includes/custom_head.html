@@ -17,4 +17,8 @@
   .claim-meta { display: block; font-size: 0.78rem; color: var(--text-secondary); margin: 0.15rem 0 0.3rem; }
   .legend { font-size: 0.8rem; color: var(--text-secondary); }
   .now-updated { font-size: 0.8rem; color: var(--text-secondary); }
+
+  /* 테마가 th, td에도 width: 100%를 줘서 첫 칸이 폭을 다 차지하던 문제 수정 */
+  th, td { width: auto; word-break: keep-all; vertical-align: top; font-size: 0.92em; line-height: 1.55; border-color: var(--text-secondary); }
+  th { white-space: nowrap; background: var(--bg-secondary); }
 </style>
