@@ -5,10 +5,17 @@ navbar_entries:
   - title: projects
     url: "#projects"
 
+  - title: thinking
+    url: thinking
+
   - title: github
     url: https://github.com/YUJAEYUN
 
 project_entries:
+  - title: Dartness
+    url: projects/dartness
+    desc: 에이전트 위임 범위를 CI와 계약으로 강제한 DART 조회 도구 — 2주간 PR 73개, 숫자는 코드만 만든다
+
   - title: 법인 뉴스 이슈 트래커
     url: projects/issue-tracker
     desc: 매일 운영하는 에이전트 판정 파이프라인 — 판정·검토·2차 점검 단계, 두 달간 30,959건 판정

@@ -1,0 +1,9 @@
+{% comment %}
+  성장 단계 배지 (Maggie Appleton digital garden: seedling / budding / evergreen)
+  사용: {% include stage.html stage=post.stage %}
+{% endcomment %}
+{% case include.stage %}
+  {% when "seedling" %}<span class="stage stage-seedling" title="씨앗: 막 떠오른 생각, 크게 바뀔 수 있음">🌱 씨앗</span>
+  {% when "budding" %}<span class="stage stage-budding" title="자라는 중: 어느 정도 정리됐지만 다시 고쳐 쓸 수 있음">🌿 자라는 중</span>
+  {% when "evergreen" %}<span class="stage stage-evergreen" title="정리됨: 거의 완성, 작은 수정만 예상">🌳 정리됨</span>
+{% endcase %}

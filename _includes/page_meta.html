@@ -1,0 +1,12 @@
+{% comment %}
+  글 머리 메타데이터 블록 (gwern.net의 created / modified / status / confidence 차용)
+  front matter: stage, confidence, created, modified
+{% endcomment %}
+{% if page.stage or page.confidence %}
+<div class="page-meta">
+  {% include stage.html stage=page.stage %}
+  {% if page.created %}<span>작성 {{ page.created }}</span>{% endif %}
+  {% if page.modified %}<span>수정 {{ page.modified }}</span>{% endif %}
+  {% if page.confidence %}<span>확신 · {{ page.confidence }}</span>{% endif %}
+</div>
+{% endif %}
